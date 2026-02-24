@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Nivi | A Royal Celebration</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Montserrat:wght@200;400;600&family=Arima:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<audio id="bgMusic" loop>
+    <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<canvas id="fireworks"></canvas>
+
+<div id="stage">
+    <section class="scene active" id="scene-1">
+        <div class="container">
+            <div class="hero-content">
+                <span class="kicker">A Rare Phenomenon — Since 2026</span>
+                <h1 class="main-title gold">NIVI</h1>
+                <p class="tamil-quote">"விண்மீன்களின் பேரழகே, உன் வரவு ஒரு வசந்தம்."</p>
+                <button id="startBtn" class="luxury-btn">EXPLORE THE STORY</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="scene" id="scene-2">
+        <div class="container split-layout">
+            <div class="text-block">
+                <span class="kicker">The Essence</span>
+                <h2 class="gold section-title">GRACE.</h2>
+                <p class="tamil-text">அமைதி என்பது பலவீனம் அல்ல, அது ஒரு அரசியின் பேராயுதம்.</p>
+                <p class="body-text">A queen doesn't need to shout to be heard; her presence is a symphony that commands the room.</p>
+            </div>
+            <div class="visual-block">
+                <div class="image-frame img-1"></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="scene" id="scene-3">
+        <div class="container split-layout reverse">
+            <div class="text-block">
+                <span class="kicker">The Legacy</span>
+                <h2 class="gold section-title">POWER.</h2>
+                <p class="tamil-text">உன் புன்னகை ஆயிரம் கவிதைகளைச் சொல்லும் அழகு.</p>
+                <p class="body-text">In a gallery of stars, you remain the masterpiece. Timeless, elegant, and forever powerful.</p>
+            </div>
+            <div class="visual-block">
+                <div class="image-frame img-2"></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="scene" id="scene-4">
+        <div class="container finale-stack">
+            <div class="finale-layer">
+                <h2 class="kicker gold">HAPPY BIRTHDAY</h2>
+                <h1 class="birthday-tamil">இனிய பிறந்தநாள் வாழ்த்துக்கள் நிவி</h1>
+                <h2 class="signature gold">Happy Birthday Nivi</h2>
+                <p class="final-wish">May your path be as bright as the stars above.</p>
+                <button onclick="location.reload()" class="retry-btn">REPLAY THE MAGIC ↺</button>
+            </div>
+        </div>
+    </section>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
